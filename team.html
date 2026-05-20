@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Team | Leadership at YAYRA LOGISTICS</title>
+  <meta name="description" content="Meet the leadership team driving innovation and excellence at YAYRA LOGISTICS. Experienced professionals committed to logistics transformation in Ghana.">
+  
+  <!-- Open Graph / SEO -->
+  <meta property="og:title" content="Our Team | Leadership at YAYRA LOGISTICS">
+  <meta property="og:description" content="Meet the leadership team driving innovation and excellence at YAYRA LOGISTICS.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yayralogistics.com/team.html">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .executive-card {
+      background: var(--navy);
+      border: 1px solid rgba(0, 136, 255, 0.3);
+      border-radius: 12px;
+      padding: 3rem 2rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+    
+    .executive-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, transparent, var(--blue), transparent);
+    }
+    
+    .initial-circle {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, var(--dark-gray), #1a365d);
+      border: 2px solid var(--silver);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      font-family: var(--font-heading);
+      color: var(--white);
+      margin: 0 auto 1.5rem;
+      box-shadow: var(--shadow-glow);
+    }
+    
+    .executive-info {
+      margin-bottom: 1.5rem;
+    }
+    
+    .executive-info h3 {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+      color: var(--white);
+    }
+    
+    .executive-info .title {
+      color: var(--blue);
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      min-height: 40px;
+    }
+    
+    .separator {
+      width: 40px;
+      height: 2px;
+      background: var(--gray);
+      margin: 0 auto 1.5rem;
+    }
+    
+    .executive-description {
+      color: var(--silver);
+      font-size: 0.95rem;
+      margin-bottom: 2rem;
+      flex-grow: 1;
+      font-style: italic;
+    }
+    
+    .card-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      align-items: center;
+    }
+    
+    .read-more-btn {
+      background: transparent;
+      color: var(--white);
+      border: 1px solid var(--blue);
+      padding: 10px 20px;
+      border-radius: 4px;
+      transition: var(--transition);
+      width: 100%;
+      max-width: 200px;
+    }
+    
+    .read-more-btn:hover {
+      background: rgba(0, 136, 255, 0.1);
+      box-shadow: inset 0 0 10px rgba(0, 136, 255, 0.3);
+    }
+    
+    .linkedin-btn {
+      color: var(--silver);
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .linkedin-btn:hover {
+      color: var(--blue);
+    }
+    
+    /* Modal Styles */
+    .executive-modal {
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(10, 25, 41, 0.9);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition);
+      padding: 2rem;
+    }
+    
+    .executive-modal.active {
+      opacity: 1;
+      pointer-events: all;
+    }
+    
+    .modal-content {
+      background: var(--navy);
+      border: 1px solid var(--blue);
+      border-radius: 12px;
+      padding: 3rem;
+      max-width: 800px;
+      width: 100%;
+      position: relative;
+      box-shadow: 0 0 40px rgba(0, 136, 255, 0.2);
+      transform: translateY(20px);
+      transition: transform 0.4s ease;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+    
+    .executive-modal.active .modal-content {
+      transform: translateY(0);
+    }
+    
+    .close-modal {
+      position: absolute;
+      top: 1.5rem;
+      right: 1.5rem;
+      background: transparent;
+      border: none;
+      color: var(--silver);
+      font-size: 2rem;
+      cursor: pointer;
+      transition: var(--transition);
+      padding: 0;
+      line-height: 1;
+    }
+    
+    .close-modal:hover {
+      color: var(--blue);
+    }
+    
+    .modal-body h3 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    
+    .modal-body .title {
+      color: var(--blue);
+      margin-bottom: 2rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    
+    .modal-body p {
+      color: var(--silver);
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
+      font-size: 1.1rem;
+    }
+    
+    @media(max-width: 768px) {
+      .modal-content { padding: 2rem 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="main-nav">
+    <div class="logo">
+      <a href="index.html" class="text-logo">YAYRA <span>LOGISTICS</span></a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="team.html" class="active">Our Team</a></li>
+      <li><a href="contact.html" class="cta-nav">Contact</a></li>
+    </ul>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <main>
+  <!-- Hero Section -->
+  <section class="hero-sub" style="background: linear-gradient(180deg, rgba(10, 25, 41, 0.8) 0%, var(--dark-gray) 100%), url('https://images.unsplash.com/photo-1519003722824-194d4455a60c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;">
+    <div class="hero-bg-animation"></div>
+    <h1 class="reveal glow-text">LEADERSHIP</h1>
+    <p class="reveal">Driving Innovation, Delivering Excellence</p>
+  </section>
+
+  <!-- Executive Cards -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="grid-3">
+        
+        <!-- Card 1 -->
+        <div class="executive-card tilt-card reveal">
+          <div class="card-header">
+            <div class="initial-circle">S</div>
+            <div class="executive-info">
+              <h3>Sebastian Egeh</h3>
+              <p class="title">Chief Executive Officer & President</p>
+            </div>
+            <div class="separator"></div>
+          </div>
+          <div class="executive-description">
+            <p>"Visionary leader driving strategic growth and operational innovation."</p>
+          </div>
+          <div class="card-actions">
+            <button class="read-more-btn" data-target="modal-seb">Read Full Profile</button>
+            <a href="https://www.linkedin.com/in/sebastianegeh/" target="_blank" rel="noopener" class="linkedin-btn">
+              <span>in</span> LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="executive-card tilt-card reveal" style="transition-delay: 0.1s;">
+          <div class="card-header">
+            <div class="initial-circle">P</div>
+            <div class="executive-info">
+              <h3>Pamela Tackie</h3>
+              <p class="title">SVP, Human Resources & Chief Finance Officer</p>
+            </div>
+            <div class="separator"></div>
+          </div>
+          <div class="executive-description">
+            <p>"Strategic HR leader and financial expert driving organizational growth."</p>
+          </div>
+          <div class="card-actions">
+            <button class="read-more-btn" data-target="modal-pam">Read Full Profile</button>
+            <a href="https://www.linkedin.com/in/pamela-tackie-7a98b2334/" target="_blank" rel="noopener" class="linkedin-btn">
+              <span>in</span> LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="executive-card tilt-card reveal" style="transition-delay: 0.2s;">
+          <div class="card-header">
+            <div class="initial-circle">K</div>
+            <div class="executive-info">
+              <h3>Kwaku Gyimah Bempong</h3>
+              <p class="title">Senior Vice President & Chief Operating Officer</p>
+            </div>
+            <div class="separator"></div>
+          </div>
+          <div class="executive-description">
+            <p>"Operations leader ensuring excellence in service delivery and coordination."</p>
+          </div>
+          <div class="card-actions">
+            <button class="read-more-btn" data-target="modal-kwa">Read Full Profile</button>
+            <a href="https://www.linkedin.com/in/kwaku-gyimah-bempong-36a804379/" target="_blank" rel="noopener" class="linkedin-btn">
+              <span>in</span> LinkedIn
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding" style="background: var(--dark-gray); border-top: 1px solid var(--glass-border);">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:2rem;">
+        <h2 class="section-title-gradient">What We Stand For</h2>
+      </div>
+      <div class="grid-3">
+        <div class="glass-card reveal"><h3 style="color:var(--white); font-size:1rem;">Customer-Centricity</h3></div>
+        <div class="glass-card reveal"><h3 style="color:var(--white); font-size:1rem;">Innovation</h3></div>
+        <div class="glass-card reveal"><h3 style="color:var(--white); font-size:1rem;">Integrity</h3></div>
+        <div class="glass-card reveal"><h3 style="color:var(--white); font-size:1rem;">Excellence</h3></div>
+        <div class="glass-card reveal"><h3 style="color:var(--white); font-size:1rem;">Collaboration</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding" style="background: var(--navy); border-top:1px solid var(--glass-border);">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:2rem;">
+        <h2 class="section-title-gradient">Leadership Approach</h2>
+      </div>
+      <div class="grid-3">
+        <div class="glass-card reveal">
+          <h3 style="color:var(--white); margin-bottom:0.8rem;">Strategic Clarity</h3>
+          <p>Our leadership team makes decisions with long-term growth, service quality, and operational discipline in mind.</p>
+        </div>
+        <div class="glass-card reveal">
+          <h3 style="color:var(--white); margin-bottom:0.8rem;">People & Performance</h3>
+          <p>We build capable teams, clear processes, and a culture of accountability to deliver consistent results.</p>
+        </div>
+        <div class="glass-card reveal">
+          <h3 style="color:var(--white); margin-bottom:0.8rem;">Innovation with Purpose</h3>
+          <p>Technology is applied where it improves speed, visibility, and customer experience, not just for appearances.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modals -->
+  <!-- Sebastian Modal -->
+  <div class="executive-modal" id="modal-seb" role="dialog" aria-modal="true" aria-labelledby="seb-title">
+    <div class="modal-content">
+      <button class="close-modal" aria-label="Close modal">&times;</button>
+      <div class="modal-body">
+        <h3 id="seb-title">Sebastian Egeh</h3>
+        <p class="title">Chief Executive Officer & President</p>
+        <p>Sebastian Egeh serves as the CEO and President of YAYRA LOGISTICS, providing strategic direction and executive leadership across the organization. He is focused on building a logistics company that combines operational excellence, dependable service, and market-driven innovation.</p>
+        <p>His leadership style centers on structure, accountability, and customer value. By aligning teams, systems, and partnerships, he has helped position YAYRA LOGISTICS as a trusted logistics partner for businesses that need consistency, visibility, and speed.</p>
+        <p>Sebastian's long-term vision is to scale YAYRA into a leading African logistics brand that not only moves goods efficiently, but also supports trade growth, business expansion, and economic opportunity.</p>
+        <div style="margin-top: 2rem;">
+          <a href="https://www.linkedin.com/in/sebastianegeh/" target="_blank" rel="noopener" class="btn-primary" style="font-size: 0.9rem; padding: 10px 20px;">Connect on LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pamela Modal -->
+  <div class="executive-modal" id="modal-pam" role="dialog" aria-modal="true" aria-labelledby="pam-title">
+    <div class="modal-content">
+      <button class="close-modal" aria-label="Close modal">&times;</button>
+      <div class="modal-body">
+        <h3 id="pam-title">Pamela Tackie</h3>
+        <p class="title">Senior Vice President, Human Resources & Chief Finance Officer</p>
+        <p>Pamela Tackie serves as Senior Vice President of Human Resources and Chief Finance Officer, where she leads people strategy, organizational development, and financial stewardship at YAYRA LOGISTICS. She brings a strong blend of analytical thinking, operational planning, and systems-oriented execution.</p>
+        <p>She plays a central role in building a high-performance culture by developing efficient internal processes, strengthening team coordination, and ensuring decisions are backed by clear financial priorities. Her leadership supports both day-to-day stability and long-term growth.</p>
+        <p>Pamela is committed to building a resilient organization where talent, culture, and financial discipline work together to deliver reliable service and sustained business value.</p>
+        <div style="margin-top: 2rem;">
+          <a href="https://www.linkedin.com/in/pamela-tackie-7a98b2334/" target="_blank" rel="noopener" class="btn-primary" style="font-size: 0.9rem; padding: 10px 20px;">Connect on LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Kwaku Modal -->
+  <div class="executive-modal" id="modal-kwa" role="dialog" aria-modal="true" aria-labelledby="kwa-title">
+    <div class="modal-content">
+      <button class="close-modal" aria-label="Close modal">&times;</button>
+      <div class="modal-body">
+        <h3 id="kwa-title">Kwaku Gyimah Bempong</h3>
+        <p class="title">Senior Vice President & Chief Operating Officer</p>
+        <p>Kwaku Gyimah Bempong serves as Senior Vice President and Chief Operating Officer, overseeing day-to-day service delivery, workflow coordination, and operational quality across YAYRA LOGISTICS. He leads execution with a strong focus on precision, responsiveness, and reliability.</p>
+        <p>He is responsible for translating strategy into practical operations by coordinating teams, improving service processes, and maintaining high standards across logistics activities. His approach emphasizes efficiency, clear communication, and disciplined follow-through.</p>
+        <p>Kwaku is passionate about operational excellence and continuous improvement, ensuring YAYRA clients receive dependable support and a consistent service experience.</p>
+        <div style="margin-top: 2rem;">
+          <a href="https://www.linkedin.com/in/kwaku-gyimah-bempong-36a804379/" target="_blank" rel="noopener" class="btn-primary" style="font-size: 0.9rem; padding: 10px 20px;">Connect on LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <a href="index.html" class="text-logo" style="margin-bottom: 1rem; display: inline-block;">YAYRA <span>LOGISTICS</span></a>
+          <p style="margin-top: 1rem; line-height: 1.6; color: var(--silver); text-align: left;">
+            YAYRA LOGISTICS is a premier Ghanaian logistics firm engineered to provide dependable, tech-driven supply chain solutions. We bridge gaps in African supply chains with intelligence, operational excellence, and precision routing algorithms.
+          </p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <p>Email: <a href="mailto:info@yayralogistics.com">info@yayralogistics.com</a></p>
+          <p>Phone: <a href="tel:+233509470647">+233 50 947 0647</a></p>
+          <p>Location: Accra, Ghana</p>
+        </div>
+        <div class="footer-section">
+          <h4>Connect</h4>
+          <div class="social-links">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 YAYRA LOGISTICS. All Rights Reserved. Engineered in Ghana.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+  <!-- WhatsApp Floating Icon -->
+  <a href="https://wa.me/233509470647" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" width="32" height="32" fill="currentColor">
+      <path d="M16 2a13.9 13.9 0 0 0-11.85 21.36l-2 5.92 6.13-1.95A13.92 13.92 0 1 0 16 2zm0 25.43a11.51 11.51 0 0 1-5.9-1.6l-.42-.25-4.4 1.4 1.18-4.25-.28-.44A11.53 11.53 0 1 1 16 27.43zm6.3-8.6c-.35-.17-2.05-1-2.37-1.13-.3-.1-.54-.16-.76.16-.23.33-.9 1.14-1.1 1.37-.2.23-.42.26-.77.08a9.42 9.42 0 0 1-2.77-1.7 10.45 10.45 0 0 1-1.9-2.38c-.2-.34 0-.5.18-.68.16-.16.35-.4.53-.6.18-.2.24-.35.35-.58.12-.24.06-.45-.03-.63-.1-.17-.77-1.84-1.05-2.52-.27-.66-.55-.57-.76-.58h-.65c-.23 0-.6.08-.92.42a2.8 2.8 0 0 0-.85 2.06c0 1.2 1.23 2.37 1.4 2.6.17.23 3.1 4.74 7.5 6.64.93.4 1.66.64 2.23.82.94.3 1.8.26 2.47.16.75-.11 2.05-.83 2.34-1.63.3-.8.3-1.48.2-1.63-.1-.14-.36-.23-.7-.4z"/>
+    </svg>
+  </a>
+</body>
+</html>

@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | YAYRA LOGISTICS</title>
+  <meta name="description" content="Get in touch with YAYRA LOGISTICS for all your logistics needs in Ghana. Email: info@yayralogistics.com | Phone: +233 50 947 0647">
+  
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body {
+      position: relative;
+    }
+    
+    .contact-bg-grid {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-image: 
+        linear-gradient(rgba(0, 136, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 136, 255, 0.05) 1px, transparent 1px);
+      background-size: 50px 50px;
+      z-index: -2;
+    }
+    
+    .contact-bg-glow {
+      position: absolute;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(0, 136, 255, 0.1) 0%, transparent 70%);
+      top: 20%;
+      right: -10%;
+      z-index: -1;
+      border-radius: 50%;
+    }
+    
+    .contact-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 4rem;
+      position: relative;
+      z-index: 2;
+    }
+    
+    .contact-info-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+    
+    .contact-card {
+      background: rgba(17, 34, 51, 0.8);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(0, 136, 255, 0.2);
+      border-radius: 12px;
+      padding: 2.5rem 2rem;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    
+    .contact-card:hover {
+      border-color: rgba(0, 136, 255, 0.6);
+      box-shadow: var(--shadow-glow);
+    }
+    
+    .contact-card h3 {
+      color: var(--blue);
+      margin-bottom: 0.5rem;
+      font-size: 1.2rem;
+    }
+    
+    .contact-card p {
+      color: var(--silver);
+      margin-bottom: 0.5rem;
+      font-size: 1.1rem;
+    }
+    
+    .contact-card a {
+      color: var(--white);
+      font-weight: bold;
+      margin-top: 0.5rem;
+      display: inline-block;
+      font-size: 1.1rem;
+    }
+    
+    .contact-card a:hover {
+      color: var(--blue);
+    }
+    
+    .contact-form {
+      background: rgba(17, 34, 51, 0.8);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      padding: 3rem;
+      border-radius: 12px;
+      border: 1px solid rgba(0, 136, 255, 0.2);
+    }
+    
+    .contact-form h3 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: var(--white);
+    }
+
+    .form-intro {
+      color: var(--silver);
+      font-size: 1.05rem;
+      line-height: 1.7;
+      margin-bottom: 2rem;
+    }
+    
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    
+    input, textarea, select {
+      width: 100%;
+      padding: 15px;
+      background: rgba(10, 25, 41, 0.8);
+      border: 1px solid rgba(184, 197, 214, 0.2);
+      border-radius: 8px;
+      color: var(--white);
+      font-family: var(--font-body);
+      font-size: 1rem;
+      transition: var(--transition);
+    }
+    
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: var(--blue);
+      box-shadow: 0 0 10px rgba(0, 136, 255, 0.2);
+    }
+    
+    textarea {
+      resize: vertical;
+      min-height: 150px;
+      margin-bottom: 1.5rem;
+    }
+    
+    .submit-btn {
+      width: 100%;
+      text-align: center;
+    }
+    
+    @media(max-width: 992px) {
+      .contact-wrapper { grid-template-columns: 1fr; }
+    }
+    
+    @media(max-width: 576px) {
+      .form-row { grid-template-columns: 1fr; }
+      .contact-form { padding: 2rem 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="main-nav">
+    <div class="logo">
+      <a href="index.html" class="text-logo">YAYRA <span>LOGISTICS</span></a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="team.html">Our Team</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <main>
+  <!-- Hero Section -->
+  <section class="hero-sub" style="background: linear-gradient(180deg, rgba(10, 25, 41, 0.8) 0%, var(--dark-gray) 100%), url('https://images.unsplash.com/photo-1519003722824-194d4455a60c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;">
+    <div class="hero-bg-animation"></div>
+    <h1 class="reveal glow-text">GET IN TOUCH</h1>
+    <p class="reveal">Establish Your Strategic Connection</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section-padding" style="position: relative; overflow: hidden; background: var(--navy);">
+    <div class="contact-bg-grid"></div>
+    <div class="contact-bg-glow"></div>
+    
+    <div class="container">
+      <div class="contact-wrapper">
+        
+        <div class="contact-info-cards reveal">
+          <div class="contact-card">
+            <h3>Email Us</h3>
+            <p>info@yayralogistics.com</p>
+            <a href="mailto:info@yayralogistics.com">Send Email</a>
+          </div>
+          
+          <div class="contact-card">
+            <h3>Call Us</h3>
+            <p>+233 50 947 0647</p>
+            <a href="tel:+233509470647">Call Now</a>
+          </div>
+          
+          <div class="contact-card">
+            <h3>Location</h3>
+            <p>Accra, Ghana</p>
+            <p style="color: var(--silver); margin-top: 0.5rem; font-size: 1rem;">Serving all of Ghana and West Africa</p>
+          </div>
+        </div>
+        
+        <div class="contact-form reveal" style="transition-delay: 0.2s;">
+          <h3>Send Us a Message</h3>
+          <p class="form-intro">Tell us what you need, and our team will respond quickly with a practical logistics solution.</p>
+          <form id="contact-form">
+            
+            <div class="form-row">
+              <div class="form-group floating">
+                <input type="text" id="name" aria-label="Your Name" placeholder=" " required>
+                <label for="name">Your Name</label>
+              </div>
+              <div class="form-group floating">
+                <input type="email" id="email" aria-label="Your Email" placeholder=" " required>
+                <label for="email">Your Email</label>
+              </div>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group floating">
+                <input type="tel" id="phone" aria-label="Phone Number" placeholder=" ">
+                <label for="phone">Phone Number</label>
+              </div>
+              <div>
+                <label for="service-interest" style="display:block; color:var(--silver); margin-bottom:0.5rem;">Service Interest</label>
+                <select id="service-interest" aria-label="Service Interest">
+                  <option value="">Select Service Interest</option>
+                  <option>Freight & Transportation</option>
+                  <option>Supply Chain Solutions</option>
+                  <option>Warehousing & Distribution</option>
+                  <option>General Inquiry</option>
+                </select>
+              </div>
+            </div>
+            
+            <div class="form-group floating" style="margin-bottom: 1.5rem;">
+              <textarea id="message" aria-label="Your Message" placeholder=" " required></textarea>
+              <label for="message">Your Message</label>
+            </div>
+            
+            <button type="submit" class="btn-primary submit-btn">Send Message</button>
+            <p id="form-feedback" style="display:none; margin-top:1rem;"></p>
+          </form>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding" style="background: var(--dark-gray); border-top:1px solid var(--glass-border);">
+    <div class="container text-center">
+      <h2 class="section-title-gradient">Hours of Operation</h2>
+      <p style="margin-top:1rem;">Monday - Friday: 8:00 AM - 6:00 PM</p>
+      <p>Saturday: 9:00 AM - 2:00 PM</p>
+      <p>Sunday: Closed</p>
+    </div>
+  </section>
+
+  <section class="section-padding" style="background: var(--navy); border-top:1px solid var(--glass-border);">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:2rem;">
+        <h2 class="section-title-gradient">What Happens Next</h2>
+      </div>
+      <div class="grid-3">
+        <div class="glass-card reveal">
+          <h3 style="color:var(--white); margin-bottom:0.8rem;">1. Initial Response</h3>
+          <p>Our team reviews your request and responds with next steps and required details.</p>
+        </div>
+        <div class="glass-card reveal">
+          <h3 style="color:var(--white); margin-bottom:0.8rem;">2. Solution Proposal</h3>
+          <p>We recommend the right logistics approach based on your route, timeline, and cargo profile.</p>
+        </div>
+        <div class="glass-card reveal">
+          <h3 style="color:var(--white); margin-bottom:0.8rem;">3. Service Activation</h3>
+          <p>Once approved, we activate operations and keep you informed from start to completion.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding" style="background: var(--dark-gray); border-top:1px solid var(--glass-border);">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:2rem;">
+        <h2 class="section-title-gradient">Frequently Asked Questions</h2>
+      </div>
+      <div class="grid-2">
+        <details class="glass-card reveal service-accordion" open>
+          <summary><h3 style="color:var(--white); font-size:1rem;">Do you handle nationwide delivery in Ghana?</h3></summary>
+          <p style="margin-top:1rem;">Yes. We support deliveries across major cities and regions in Ghana, including inter-city distribution routes.</p>
+        </details>
+        <details class="glass-card reveal service-accordion">
+          <summary><h3 style="color:var(--white); font-size:1rem;">Can YAYRA support recurring business shipments?</h3></summary>
+          <p style="margin-top:1rem;">Absolutely. We provide structured recurring logistics support for businesses with regular movement needs.</p>
+        </details>
+        <details class="glass-card reveal service-accordion">
+          <summary><h3 style="color:var(--white); font-size:1rem;">Do you provide tracking and status updates?</h3></summary>
+          <p style="margin-top:1rem;">Yes. We maintain communication and visibility throughout the shipment lifecycle.</p>
+        </details>
+        <details class="glass-card reveal service-accordion">
+          <summary><h3 style="color:var(--white); font-size:1rem;">How quickly can we begin?</h3></summary>
+          <p style="margin-top:1rem;">After discussing your needs, we provide timelines and can onboard quickly based on your service requirements.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <a href="index.html" class="text-logo" style="margin-bottom: 1rem; display: inline-block;">YAYRA <span>LOGISTICS</span></a>
+          <p style="margin-top: 1rem; line-height: 1.6; color: var(--silver); text-align: left;">
+            YAYRA LOGISTICS is a premier Ghanaian logistics firm engineered to provide dependable, tech-driven supply chain solutions. We bridge gaps in African supply chains with intelligence, operational excellence, and precision routing algorithms.
+          </p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <p>Email: <a href="mailto:info@yayralogistics.com">info@yayralogistics.com</a></p>
+          <p>Phone: <a href="tel:+233509470647">+233 50 947 0647</a></p>
+          <p>Location: Accra, Ghana</p>
+        </div>
+        <div class="footer-section">
+          <h4>Connect</h4>
+          <div class="social-links">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 YAYRA LOGISTICS. All Rights Reserved. Engineered in Ghana.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+  <!-- WhatsApp Floating Icon -->
+  <a href="https://wa.me/233509470647" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" width="32" height="32" fill="currentColor">
+      <path d="M16 2a13.9 13.9 0 0 0-11.85 21.36l-2 5.92 6.13-1.95A13.92 13.92 0 1 0 16 2zm0 25.43a11.51 11.51 0 0 1-5.9-1.6l-.42-.25-4.4 1.4 1.18-4.25-.28-.44A11.53 11.53 0 1 1 16 27.43zm6.3-8.6c-.35-.17-2.05-1-2.37-1.13-.3-.1-.54-.16-.76.16-.23.33-.9 1.14-1.1 1.37-.2.23-.42.26-.77.08a9.42 9.42 0 0 1-2.77-1.7 10.45 10.45 0 0 1-1.9-2.38c-.2-.34 0-.5.18-.68.16-.16.35-.4.53-.6.18-.2.24-.35.35-.58.12-.24.06-.45-.03-.63-.1-.17-.77-1.84-1.05-2.52-.27-.66-.55-.57-.76-.58h-.65c-.23 0-.6.08-.92.42a2.8 2.8 0 0 0-.85 2.06c0 1.2 1.23 2.37 1.4 2.6.17.23 3.1 4.74 7.5 6.64.93.4 1.66.64 2.23.82.94.3 1.8.26 2.47.16.75-.11 2.05-.83 2.34-1.63.3-.8.3-1.48.2-1.63-.1-.14-.36-.23-.7-.4z"/>
+    </svg>
+  </a>
+</body>
+</html>
